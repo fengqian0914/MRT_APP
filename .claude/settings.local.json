@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/chan/Desktop/Metro-Journey-Stamp-Collection-main/app/src/main -type f \\\\\\( -name \"*.kt\" -o -name \"*.java\" \\\\\\) -exec grep -l \"firebase_database_url\\\\|google_api_key\\\\|google_app_id\\\\|gcm_defaultSenderId\" {} \\\\;)",
+      "Bash(xargs grep:*)"
+    ]
+  }
+}

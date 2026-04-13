@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 登入页面 -->
+    <string name="app_versions">1.0</string>
+    <string name="app_name">捷旅印然</string>
+    <string name="login">登录</string>
+    <string name="email">信箱</string>
+    <string name="password">密码</string>
+    <string name="forget_password">忘记密码</string>
+    <string name="Guest_login">游客登入</string>
+    <!-- 注册 -->
+    <string name="password_repeat">确认密码</string>
+    <string name="back">返回</string>
+    <string name="username">用户名</string>
+    <string name="user_Photo_stickers">头像选择</string>
+    <string name="Submit_registration">送出注册</string>
+    <string name="register">前往注册帐号</string>
+    <string name="register_r">注册帐号</string>
+    <string name="Task">任务</string>
+    <string name="Achievement">成就</string>
+    <string name="setting_text">设置</string>
+    <string name="logout">登出</string>
+    <string name="settiing_user">个人资料</string>
+    <string name="settiing_notifications">通知</string>
+    <string name="settiing_moonmode">黑暗模式</string>
+    <string name="Gender_Male">男性</string>
+    <string name="Gender_Female">女性</string>
+    <string name="Gender_Other">其他/不方便透露</string>
+    <string name="register_left_text">尚未注册帐号?</string>
+    <string name="wecome_text">欢迎来到，捷旅印然</string>
+    <string name="scan_result">扫描结果</string>
+    <string name="route_BL">板南线</string>
+    <string name="route_BR">文湖线</string>
+    <string name="route_G">松山新店线</string>
+    <string name="route_O">中和新芦线</string>
+    <string name="route_Y">环状线</string>
+    <string name="route_R">淡水信义线</string>
+    <string name="route_R22A">新北投支线</string>
+    <string name="route_G03A">小碧潭支线</string>
+    <string name="route_BL_en">BL</string>
+    <string name="route_BR_en">BR</string>
+    <string name="route_G_en">G</string>
+    <string name="route_O_en">O</string>
+    <string name="route_Y_en">Y</string>
+    <string name="route_R_en">R</string>
+    <string name="scan">扫描</string>
+    <string name="Camera_verify_btn">集章去</string>
+    <!-- 首页 -->
+    <string name="start_station">出发站</string>
+    <string name="end_station">终点站</string>
+    <string name="total_times">预计搭乘时间</string>
+    <string name="total_money">票价</string>
+    <string name="station_data_btn">看更多车站资讯</string>
+    <string name="return_btn">重置</string>
+    <string name="unanimous_vote">普通票</string>
+    <string name="Discount_tickets">优惠票</string>
+    <string name="Taipei_City_Children_Ticket">台北儿童票</string>
+    <string name="dollar">元</string>
+    <string name="tickey_type">票种</string>
+    <!-- 路线规划 -->
+    <string name="route_planning_btn">路线规划</string>
+    <!-- 车站资讯页面 -->
+    <string name="Station_information">车站资讯</string>
+    <string name="Station_informationText">车站介绍</string>
+
+    <string name="Train_information">列车资讯</string>
+    <string name="ExitType1_0">楼梯</string>
+    <string name="ExitType1_1">无楼梯</string>
+    <string name="ExitType2_0">无手扶梯</string>
+    <string name="ExitType2_1">双向扶梯</string>
+    <string name="ExitType2_2">向上扶梯</string>
+    <string name="ExitType2_3">向下扶梯</string>
+    <string name="ExitType2_4">时段调整</string>
+
+    <string name="ExitType3_0">电梯</string>
+    <string name="ExitType3_1">无电梯</string>
+    <!-- 列车资讯页面 -->
+    <string name="Train_arrives">列车到站</string>
+    <string name="Train_arrives_time">秒后更新</string>
+    <string name="remindbtn">到站提醒</string>
+    <string name="errorStation">异常：环状线部分路段因故损毁，以至于本路段资讯无法显示</string>
+    <string name="errorStation2">异常：捷运系统资讯异常，往板桥段列车可能无法正常显示。且部分资讯读取异常</string>
+    <string name="ToStationText">往</string>
+    <string name="arriving_in_minutes">%1$s 将在 %2$s 分钟后到达</string>
+    <string name="train_approaching">列车即将到达!!!</string>
+    <string name="train_reciprocal_error">倒计时时间错误</string>
+    <string name="setting_success_reminder">成功设置，将在到站前提醒。</string>
+
+    <!-- 商城页面 -->
+    <string name="StoreName">点数商城</string>
+    <string name="ProductquantityName">剩余数量</string>
+    <string name="exchange">兑换</string>
+    <!-- 商城弹跳 -->
+    <string name="bottom_sheet_layout_title">兑换</string>
+    <string name="exchange_final">确定兑换</string>
+    <string name="Productquantity">剩余数量</string>
+    <string name="Redemption_successful">兑换成功</string>
+    <string name="Exchange_Instructions">购买须知：本画面仅提供模拟操作，非实际兑换。 \n 本商城部分图片为台北捷运虾皮商城</string>
+    <!-- 成就 -->
+    <string name="Task_text">任务</string>
+    <string name="Today_task">本日任务</string>
+    <string name="Tasks_of_the_week">本周任务</string>
+    <string name="This_month_tasks">本月任务</string>
+    <string name="Deadline">截止时间：</string>
+    <string name="Year">年</string>
+    <string name="moon">月</string>
+    <string name="days">日</string>
+    <string name="hour">时</string>
+    <string name="minute">分</string>
+    <string name="Second">秒</string>
+    <string name="Bronze_Award">铜牌奖励</string>
+    <string name="Silver_Award">银牌奖励</string>
+    <string name="Gold_Award">金牌奖励</string>
+
+    <!-- 设定页面 -->
+    <string name="Setting_default_name">用户名</string>
+    <string name="Setting_tab_name">名称修改</string>
+    <string name="Setting_tab_password">密码修改</string>
+    <string name="Setting_tab_Image">照片修改</string>
+    <string name="Setting_btnEmail">送出验证信</string>
+    <!-- 兑换券页面 -->
+    <string name="ProductName">商品名称：</string>
+    <string name="expiryTime">到期日：</string>
+    <string name="Not_used_information">未使用</string>
+    <string name="Expired_information">已失效</string>
+    <string name="QR_quantity_Title">数量：</string>
+    <string name="QR_redeemCode_Title">兑换码：</string>
+    <string name="QR_Title">扫描兑换</string>
+    <string name="QR_Change_btn">确定兑换</string>
+    <string name="Coupon_expired_text">已失效</string>
+    <string name="No_coupon_available">无可用兑换券</string>
+    <string name="No_expired_vouchers">无失效兑换券</string>
+    <!-- 设定选单 -->
+    <string name="Setting_user">个人资料</string>
+    <string name="Setting_Station">小工具</string>
+    <string name="Setting_coupon">兑换纪录</string>
+    <string name="Setting_language">语言</string>
+    <string name="Setting_darkmode">夜间模式</string>
+    <string name="Setting_FAQ">常见问题</string>
+    <string name="Setting_about">联系我们</string>
+    <string name="Setting_other">设定</string>
+    <string name="Setting_logout">登出</string>
+    <!-- 个人资料 -->
+    <string name="Setting_user_title">个人资料修改</string>
+    <string name="Setting_user_username">用户名</string>
+    <string name="Setting_user_submit">确定变更</string>
+    <!-- 语言选单 -->
+    <string name="setting_language_title">语言</string>
+    <string name="setting_language_btn">变更语言</string>
+    <string name="bar_home">首页</string>
+    <string name="bar_store">商城</string>
+    <string name="password_repeact">确认密码</string>
+    <!-- 常用站点选单 -->
+    <string name="setting_stations_spinner_route">选择路线：</string>
+    <string name="setting_stations_spinner_station">选择站点：</string>
+    <string name="setting_stations_confirm">确认站点：</string>
+    <string name="setting_stations_btn">储存</string>
+    <string name="setting_stations_info">小工具介绍</string>
+    <string name="setting_stations_Title">小工具-站点设置</string>
+    <!-- Faq选单 -->
+    <string name="setting_FAQ_Title">常见问题</string>
+    <!-- Widget 小工具 -->
+    <string name="Last_updated">最后更新时间：</string>
+    <string name="SetStation">设定站点：</string>
+
+    <!-- Dialog -->
+    <string name="dialog_Previous">上一个</string>
+    <string name="dialog_Next">下一个</string>
+    <!-- 列车进站资讯   -->
+
+    <string name="Train_Approaching">列车进站中</string>
+    <string name="End_Service">营运时间已过</string>
+    <string name="Loading_Data">资料读取中</string>
+    <!--FAQ-->
+    <string name="faq_title_1">这个 APP 有哪些功能？</string>
+    <string name="faq_ans_1">积分收集：用户可以通过扫描车站 QR 码来赚取积分。\n兑换商品：累积的积分可在 APP 中兑换精选商品。（模拟）\n地铁信息查询：提供即时车站信息、票价查询、预估行程时间、路线。\n小工具：提供地铁到站时间的即时查询，方便用户随时掌握行程。</string>
+
+    <string name="faq_title_2">是否可以修改资料？</string>
+    <string name="faq_ans_2">答案：用户可以修改个人资料，包括名称、密码和照片。请至“设置”页面选择“编辑个人资料”进行更新。</string>
+
+    <string name="faq_title_3">如何获取积分？</string>
+    <string name="faq_ans_3">方法一：在车站扫描 QR 码，每次扫描成功后将获得相应的积分。\n方法二：收集特定站点成就，例如完成名称有“山”的站点。\n注意：每个 QR 码一天只能扫描一次。扫描时请确保网络连接正常，并授权相机访问权限。</string>
+
+    <string name="faq_title_4">如何查询车站信息、列车信息或票价？</string>
+    <string name="faq_ans_4">车站信息：在 APP 中的首页中选择您的站点，点击“i”图标后至车站信息，即可查看每个车站的详细信息，包括出入口位置、便利设施等。\n列车信息：在 APP 中的首页中选择您的站点，点击“i”图标后至车站信息，向左滑动至列车信息后，即可查看该车站的列车到站时间。\n票价查询：在 APP 中的首页中选择起点和终点站，系统会自动计算票价和预估行程时间，帮助您规划行程。</string>
+
+    <string name="faq_title_5">无法扫描 QR 码怎么办？</string>
+    <string name="faq_ans_5">确认是否曾到达过该站点：确保您已到达指定站点，且该站点的 QR 码尚未被扫描，只有首次扫描的站点 QR 码才有效。\n确认 QR 码是否正确：请确认扫描的 QR 码对应该地铁站点。\n其他解决方法：\n1. 清洁相机镜头。\n2. 检查网络连接稳定性。\n3. 若仍无法扫描，请重启 APP 再次尝试。</string>
+
+    <string name="faq_title_6">小工具如何使用？</string>
+    <string name="faq_ans_6">添加小工具：首次使用时，需至“设置”页面选择“常用站点”，选择您要的路线和站点，按下保存并授权后，将小工具放置于桌面。\n站点修改：如需修改站点，可在“设置”页面中重新选择站点后保存。</string>
+
+    <string name="faq_title_7">如何使用兑换功能？</string>
+    <string name="faq_ans_7">进入兑换中心：打开 APP，选择“商城”页面，浏览可兑换商品。\n确认兑换：点击“立即兑换”按钮，获取商品兑换码或 QR 码。在兑换记录界面中，选择未使用商品，点击“兑换”，并确认兑换。\n如何查看我兑换的商品？：进入“设置”页面后，点击“兑换记录”即可查看尚未使用或已失效的商品。\n注意事项：商品兑换功能为模拟功能，并无法实际获得该商品。</string>
+
+    <string name="faq_title_8">环状线异常该怎么办？</string>
+    <string name="faq_ans_8">环状线地铁部分路段于 0403 地震中受损，导致板桥-中和路段无法运行，造成部分路段的列车到站信息异常，敬请谅解。</string>
+
+    <string name="faq_title_9">如何联系客服或提供意见？</string>
+    <string name="faq_ans_9">联系方式：在 APP 的“设置”页面中，点击“关于我们”选项，查看联系方式，并可通过问卷提交问题或建议。若遇到技术问题，建议附上屏幕截图或错误描述，以便我们更快速地协助您。</string>
+
+    <string name="faq_title_10">遇到问题或错误，该如何重启或重新安装？</string>
+    <string name="faq_ans_10">重启 APP：若 APP 无法正常使用，可尝试关闭后重新打开。\n清除缓存：在手机“设置”>“应用程序”> 找到该 APP，点击“存储空间”，然后点击“清除缓存”。\n重新安装：若问题依旧，建议移除 APP 并重新安装。重新安装后，请再次登录您的账户。\n报告我们：如问题持续发生，请联系客户服务并附上问题说明，让我们协助解决。</string>
+
+    <string name="faq_title_11">你们的 API 的数据来源是什么？</string>
+    <string name="faq_ans_11">我们主要从两个部分获取\n台北地铁API：台北地铁API提供了地铁的乘车所需时间、到站时间等信息，让我们可以通过调用API获取所需的站点信息。\n数据对接“交通部TDX平台”\n运输数据流通服务TDX API：运输数据流通服务TDX API提供了众多公共交通运输数据的API，我们使用了地铁的站点内设施、票价等信息，让我们可以通过调用API获取所需的站点信息。</string>
+    <string name="data_integration_taipei_metro">数据对接「台北捷运」</string>
+    <string name="data_integration_tdx_platform">数据对接「台湾交通部TDX平台」</string>
+    <!--联系我们-->
+    <string name="about_form_title">意见反馈与问题报告</string>
+    <string name="about_form_text">您的意见是我们进步的动力！如果您有建议、反馈或遇到问题，请让我们知道。填写反馈表单后，我们会仔细阅读每一条反馈，并努力改进，以提供更好的应用体验。</string>
+    <string name="about_form_btn">立即反馈</string>
+
+    <!-- 其他   -->
+
+    <string name="after_login" >登录后查看</string>
+    <string name="backdialog_title">确认离开</string>
+    <string name="backdialog_msg">你确定要离开吗?</string>
+    <string name="backdialog_y">是</string>
+    <string name="backdialog_n">否</string>
+    <string name="Guest_Title">游客账户</string>
+    <string name="ribbonName">尚未解锁</string>
+    <string name="input_all_fields">请输入所有栏位</string>
+    <string name="registration_success">注册成功</string>
+    <string name="save_user_data_failed">保存失败，重试或反馈</string>
+    <string name="email_already_registered">邮箱已注册</string>
+    <string name="registration_failed">注册失败，重试或反馈</string>
+    <string name="image_upload_failed">图片上传失败，重试或反馈</string>
+    <string name="image_saved_successfully">图片保存成功</string>
+    <string name="image_save_failed">保存图片失败，重试或反馈</string>
+    <string name="operation_too_fast">操作过快，请稍后再试</string>
+    <string name="station_already_visited">无法登记，站已到达</string>
+    <string name="station_not_exist">站不存在</string>
+    <string name="document_not_exist">文档不存在，重试或反馈</string>
+    <string name="read_failed">读取失败，重试或反馈</string>
+    <string name="clear_and_retry">清除后重试</string>
+    <string name="enter_new_name">输入新名称</string>
+    <string name="get_user_data_failed">获取资料失败，重试或反馈</string>
+    <string name="modified">已修改</string>
+    <string name="creating_widget">建立小工具中</string>
+    <string name="confirm_widget_request">确认小工具请求</string>
+    <string name="request_failed">请求失败，系统不支持</string>
+    <string name="widget_not_supported">不支持小工具</string>
+    <string name="change_successful">更改成功</string>
+    <string name="change_name_failed">更改名称失败，重试或反馈</string>
+    <string name="reset_password_email_sent">重置邮件已发</string>
+    <string name="reset_password_email_failed">邮件发送失败，重试或反馈</string>
+    <string name="failure_retry_or_report">失败，重试或反馈</string>
+    <string name="qr_code_generation_failed">无法生成 QR 码，重试或反馈</string>
+    <string name="widget_added_to_home">小工具已添加到桌面</string>
+    <string name="registration_successful">登记成功</string>
+    <string name="registration_failed_retry_or_report">登记失败，重试或反馈</string>
+    <string name="camera_required">必须开启相机才可使用</string>
+    <string name="please_select_station_name">请选择站名</string>
+    <string name="insufficient_coins">所需硬币不够</string>
+    <string name="coin_update_failed_retry_or_report">更新硬币数量失败，重试或反馈</string>
+    <string name="coupon_save_failed_retry_or_report">保存优惠券失败，重试或反馈</string>
+    <string name="error">错误</string>
+    <string name="Version">版本号：</string>
+    <string name="Coin">金币</string>
+    <string name="Received">已领取</string>
+    <string name="Failed_to_collect">领取失败，请重试或反馈</string>
+    <string name="Successfully_received">领取成功</string>
+    <string name="Not_qualified">不符合资格</string>
+    <string name="error_account_not_exist">账户不存在</string>
+    <string name="error_invalid_credentials">账户或密码错误</string>
+    <string name="error_account_exists">账户已存在</string>
+    <string name="error_network">网络连接问题，请检查您的连接</string>
+    <string name="error_unknown">发生未知错误</string>
+
+
+</resources>

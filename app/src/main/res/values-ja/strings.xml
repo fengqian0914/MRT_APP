@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ログインページ -->
+    <string name="app_versions">1.0</string>
+    <string name="app_name">台北Metroのスタンプ</string>
+    <string name="login">ログイン</string>
+    <string name="email">メールボックス</string>
+    <string name="password">パスワード</string>
+    <string name="forget_password">パスワードを忘れる</string>
+    <string name="Guest_login">ゲストログイン</string>
+    <!-- 登録する -->
+    <string name="password_repeat">パスワードを認証する</string>
+    <string name="back">戻る</string>
+    <string name="username">ユーザー名</string>
+    <string name="user_Photo_stickers">アバターの選択</string>
+    <string name="Submit_registration">登録を送信する</string>
+    <string name="register">アカウントの登録に進みます</string>
+    <string name="register_r">アカウントを登録する</string>
+    <string name="Task">タスク</string>
+    <string name="Achievement">達成</string>
+    <string name="setting_text">設定</string>
+    <string name="logout">サインアウト</string>
+    <string name="settiing_user">個人データ</string>
+    <string name="settiing_notifications">通知する</string>
+    <string name="settiing_moonmode">ダークモード</string>
+    <string name="Gender_Male">男</string>
+    <string name="Gender_Female">女性</string>
+    <string name="Gender_Other">その他/開示するのが不都合な場合</string>
+    <string name="register_left_text">まだアカウントを登録していませんか?</string>
+    <string name="wecome_text">台北Metroのスタンプ</string>
+    <string name="scan_result">スキャン結果</string>
+    <string name="route_BL">板南線</string>
+    <string name="route_BR">文湖線</string>
+    <string name="route_G">松山新店線</string>
+    <string name="route_O">中和新蘆線</string>
+    <string name="route_Y">環状線</string>
+    <string name="route_R">淡水信義線</string>
+    <string name="route_R22A">新北投支線</string>
+    <string name="route_G03A">小碧潭支線</string>
+    <string name="route_BL_en">BL</string>
+    <string name="route_BR_en">BR</string>
+    <string name="route_G_en">G</string>
+    <string name="route_O_en">O</string>
+    <string name="route_Y_en">Y</string>
+    <string name="route_R_en">R</string>
+    <string name="scan">スキャン</string>
+    <string name="Camera_verify_btn">スタンプを集めに行く</string>
+    <!-- フロントページ -->
+    <string name="start_station">始発駅</string>
+    <string name="end_station">ターミナル駅</string>
+    <string name="total_times">推定移動時間</string>
+    <string name="total_money">運賃</string>
+    <string name="station_data_btn">駅情報をもっと見る</string>
+    <string name="return_btn">リセット</string>
+    <string name="unanimous_vote">普通乗車券</string>
+    <string name="Discount_tickets">割引チケット</string>
+    <string name="Taipei_City_Children_Ticket">台北子供チケット</string>
+    <string name="dollar">新台湾ドル</string>
+    <string name="tickey_type">チケット種類</string>
+
+    <!-- ルート計画 -->
+    <string name="route_planning_btn">ルート計画</string>
+    <!-- 駅情報ページ -->
+    <string name="Station_information">駅情報</string>
+    <string name="Train_information">列車情報</string>
+    <string name="Station_informationText">駅の紹介</string>
+
+    <string name="ExitType1_0">階段</string>
+    <string name="ExitType1_1">階段はありません</string>
+    <string name="ExitType2_0">エスカレーターなし</string>
+    <string name="ExitType2_1">双方向エスカレーター</string>
+    <string name="ExitType2_2">エスカレーターで上がる</string>
+    <string name="ExitType2_3">下りエスカレーター</string>
+    <string name="ExitType2_4">時間帯調整</string>
+
+    <string name="ExitType3_0">エレベーター</string>
+    <string name="ExitType3_1">エレベーターなし</string>
+    <!-- 列車情報ページ -->
+    <string name="Train_arrives">列車が到着</string>
+    <string name="Train_arrives_time">数秒で更新</string>
+    <string name="remindbtn">到着リマインダー</string>
+    <string name="errorStation">異常：環状線の一部区間が何らかの理由により損傷しており、当該区間の情報が表示できない状態となっています。</string>
+    <string name="errorStation2">異常：Mrtのシステム情報に異常があり、板橋区間行きの列車が正しく表示されない場合があります。そして一部の情報が異常に読み取られる</string>
+    <string name="ToStationText">行き</string>
+    <string name="arriving_in_minutes">%1$s 行きの電車はあと %2$s 分で到着します</string>
+    <string name="train_approaching">列車がまもなく到着します!!!</string>
+    <string name="train_reciprocal_error">カウントダウン時間エラー</string>
+    <string name="setting_success_reminder">正常に設定されました。到着前に通知されます。</string>
+
+    <!-- モールページ -->
+    <string name="StoreName">ポイントショップ</string>
+    <string name="ProductquantityName">残り数量</string>
+    <string name="exchange">交換</string>
+    <!-- モールバウンス -->
+    <string name="bottom_sheet_layout_title">交換</string>
+    <string name="exchange_final">交換の確認</string>
+    <string name="Productquantity">残り数量</string>
+    <string name="Redemption_successful">交換成功</string>
+    <string name="Exchange_Instructions">購入手順: この画面ではシミュレーション操作のみが提供されており、実際の交換は行われません。 \n このモールの一部の写真は台北 Mrt Shopee Mall からのものです</string>
+    <!-- 成果 -->
+    <string name="Task_text">タスク</string>
+    <string name="Today_task">今日のタスク</string>
+    <string name="Tasks_of_the_week">今週のタスク</string>
+    <string name="This_month_tasks">今月のタスク</string>
+    <string name="Deadline">締め切り時間：</string>
+    <string name="Year">年</string>
+    <string name="moon">月</string>
+    <string name="days">日</string>
+    <string name="hour">時間</string>
+    <string name="minute">分</string>
+    <string name="Second">秒</string>
+    <string name="Bronze_Award">銅メダル報酬</string>
+    <string name="Silver_Award">銀メダル報酬</string>
+    <string name="Gold_Award">金メダル報酬</string>
+
+    <!-- 設定ページ -->
+    <string name="Setting_default_name">ユーザー名</string>
+    <string name="Setting_tab_name">名前の変更</string>
+    <string name="Setting_tab_password">パスワードの変更</string>
+    <string name="Setting_tab_Image">写真の修正</string>
+    <string name="Setting_btnEmail">確認レターを送信する</string>
+    <!-- クーポンページ -->
+    <string name="ProductName">製品名：</string>
+    <string name="expiryTime">有効期限：</string>
+    <string name="Not_used_information">未使用</string>
+    <string name="Expired_information">期限切れ</string>
+    <string name="QR_quantity_Title">量：</string>
+    <string name="QR_redeemCode_Title">コードを引き換える:</string>
+    <string name="QR_Title">スキャンして引き換える</string>
+    <string name="QR_Change_btn">交換の確認</string>
+    <string name="Coupon_expired_text">期限切れ</string>
+    <string name="No_coupon_available">利用できるクーポンはありません</string>
+    <string name="No_expired_vouchers">期限切れの引き換えクーポンはありません</string>
+    <!-- 設定メニュー -->
+    <string name="Setting_user">個人データ</string>
+    <string name="Setting_Station">ガジェット</string>
+    <string name="Setting_coupon">交換記録</string>
+    <string name="Setting_language">言語</string>
+    <string name="Setting_darkmode">ナイトモード</string>
+    <string name="Setting_FAQ">よくある質問</string>
+    <string name="Setting_about">お問い合わせ</string>
+    <string name="Setting_other">他の</string>
+    <string name="Setting_logout">サインアウト</string>
+    <!-- 個人情報 -->
+    <string name="Setting_user_title">個人情報の変更</string>
+    <string name="Setting_user_username">ユーザー名</string>
+    <string name="Setting_user_submit">変更を確認する</string>
+    <!-- 言語メニュー -->
+    <string name="setting_language_title">言語</string>
+    <string name="setting_language_btn">言語を変更する</string>
+    <string name="bar_home">ホーム</string>
+    <string name="bar_store">モール</string>
+    <string name="password_repeact">パスワードを認証する</string>
+    <!-- サイト共通メニュー -->
+    <string name="setting_stations_spinner_route">ルートを選択してください:</string>
+    <string name="setting_stations_spinner_station">サイトを選択:</string>
+    <string name="setting_stations_confirm">サイトを確認:</string>
+    <string name="setting_stations_btn">保存</string>
+    <string name="setting_stations_info">ガジェットの紹介</string>
+    <string name="setting_stations_Title">ガジェット - サイト設定</string>
+    <!-- よくある質問メニュー -->
+    <string name="setting_FAQ_Title">よくある質問</string>
+    <string name="Last_updated">最終更新日:</string>
+    <string name="SetStation">Metro 駅の地点：</string>
+    <!-- ダイアログ -->
+    <string name="dialog_Previous">前の</string>
+    <string name="dialog_Next">次</string>
+    <!-- 列車到着情報  -->
+    <string name="Train_Approaching">列車が到着します</string>
+    <string name="End_Service">営業時間終了</string>
+    <string name="Loading_Data">データの読み取り中。</string>
+
+
+    <!--    FAQ-->
+    <string name="faq_title_1">このアプリの機能は何ですか？</string>
+    <string name="faq_ans_1">ポイント収集：駅のQRコードをスキャンしてポイントを獲得できます。\n商品交換：蓄積されたポイントを使って、アプリ内で厳選商品と交換できます。（シミュレーション）\nMRT情報：リアルタイムの駅情報、運賃、予定所要時間、路線ガイドを提供します。\nウィジェット：リアルタイムでの到着情報を提供し、旅程管理が便利です。</string>
+
+    <string name="faq_title_2">データを変更できますか？</string>
+    <string name="faq_ans_2">答え：ユーザーは、名前、パスワード、写真などの個人情報を変更できます。「設定」ページで「プロフィールを編集」を選択して更新してください。</string>
+
+    <string name="faq_title_3">ポイントはどうやって獲得しますか？</string>
+    <string name="faq_ans_3">方法1：駅でQRコードをスキャンすることでポイントが獲得できます。\n方法2：「山」が名前に含まれている特定の駅の達成を収集します。\n注意：各QRコードは1日に1回のみスキャン可能です。ネットワーク接続が正常で、カメラアクセス許可があることを確認してください。</string>
+
+    <string name="faq_title_4">駅情報、列車情報、または運賃はどのように確認しますか？</string>
+    <string name="faq_ans_4">駅情報：アプリのホームページで駅を選択し、「i」アイコンをクリックして詳細な駅情報を確認します。\n列車情報：ホームページで駅を選択し、「i」アイコンをクリックしてから左にスワイプし、列車の到着時間を確認します。\n運賃：出発駅と目的駅を選択し、運賃と予想所要時間を自動計算して、旅行の計画をサポートします。</string>
+
+    <string name="faq_title_5">QRコードがスキャンできない場合はどうすればいいですか？</string>
+    <string name="faq_ans_5">駅に到着しているか確認してください：指定された駅に到着し、その駅のQRコードがまだスキャンされていないことを確認してください。\nQRコードが正しいか確認してください：スキャンしたQRコードが指定されたMRT駅に対応していることを確認してください。\n追加の解決方法：\n1. カメラレンズを清掃します。\n2. ネットワークの安定性を確認します。\n3. スキャンがまだできない場合は、アプリを再起動してもう一度試してください。</string>
+
+    <string name="faq_title_6">ウィジェットの使い方は？</string>
+    <string name="faq_ans_6">ウィジェットの追加：「設定」ページで使用する路線と駅を選択し、保存してからホーム画面にウィジェットを追加します。\n駅の変更：「設定」ページで再選択し、変更を保存してください。</string>
+
+    <string name="faq_title_7">交換機能の使い方は？</string>
+    <string name="faq_ans_7">交換センターにアクセス：アプリを開き、「モール」ページで交換可能な商品を確認します。\n交換確認：「今すぐ交換」ボタンをタップし、交換コードやQRコードを取得します。交換記録で未使用の商品を選択し、「交換」をタップして確認します。\n交換した商品の確認：「設定」ページで「交換記録」を選択して、未使用または失効した商品を確認できます。\n注意：交換機能はシミュレーション機能であり、実際の商品は取得できません。</string>
+
+    <string name="faq_title_8">環状線でのトラブル時の対処方法</string>
+    <string name="faq_ans_8">環状線の一部区間は4月3日の地震で損傷し、板橋-中和間の運行が停止しています。このため一部区間で列車到着情報に不具合が生じております。ご了承ください。</string>
+
+    <string name="faq_title_9">サポートに連絡またはフィードバックを提供するには？</string>
+    <string name="faq_ans_9">連絡方法：「設定」ページで「当社について」をタップし、連絡先情報を確認するか、アンケートを通じて問題や提案を提出できます。技術的な問題の場合は、スクリーンショットやエラーの説明を添付していただくと、迅速な対応が可能です。</string>
+
+    <string name="faq_title_10">問題やエラーに対処するために再起動または再インストールするには？</string>
+    <string name="faq_ans_10">アプリを再起動：アプリが正常に動作しない場合は、一度閉じて再度開いてください。\nキャッシュをクリア：「設定」>「アプリ」> アプリを選択して「ストレージ」に進み、「キャッシュをクリア」してください。\n再インストール：問題が解決しない場合は、アプリをアンインストールして再インストールし、再度ログインしてください。\n問題の報告：問題が解決しない場合は、サポートに連絡して問題説明を送信してください。</string>
+
+    <string name="faq_title_11">APIのデータソースはどこですか？</string>
+    <string name="faq_ans_11">主に次の2つのソースからデータを取得しています：\n台北MRT API：台北MRT APIは、所要時間や到着時間などの情報を提供します。\n交通部TDXプラットフォーム：公共交通データのAPIを提供しており、駅内の施設や運賃情報を取得できます。</string>
+    <string name="data_integration_taipei_metro">データ連携「台北メトロ」</string>
+    <string name="data_integration_tdx_platform">データ連携「台湾交通部TDXプラットフォーム」</string>
+    <!--お問い合わせ-->
+    <string name="about_form_title">フィードバックと問題報告</string>
+    <string name="about_form_text">あなたのフィードバックは私たちの進歩の原動力です！ご意見、ご提案、または問題がございましたら、お知らせください。フィードバックフォームにご記入いただいた後、すべてのフィードバックを丁寧に読み、より良いアプリ体験を提供できるよう努力いたします。</string>
+    <string name="about_form_btn">今すぐ報告</string>
+
+    <!--他の-->
+    <string name="after_login" >ログイン後に確認</string>
+    <string name="backdialog_title">終了を確認</string>
+    <string name="backdialog_msg">終了してもよろしいですか？</string>
+    <string name="backdialog_y">はい</string>
+    <string name="backdialog_n">いいえ</string>
+    <string name="Guest_Title">ゲストアカウント</string>
+    <string name="ribbonName">未解除</string>
+    <string name="input_all_fields">全ての項目を入力</string>
+    <string name="registration_success">登録成功</string>
+    <string name="save_user_data_failed">保存失敗、再試行か報告</string>
+    <string name="email_already_registered">メール登録済み</string>
+    <string name="registration_failed">登録失敗、再試行か報告</string>
+    <string name="image_upload_failed">画像アップロード失敗、再試行か報告</string>
+    <string name="image_saved_successfully">画像保存成功</string>
+    <string name="image_save_failed">画像保存失敗、再試行か報告</string>
+    <string name="operation_too_fast">早すぎます、後ほど再試行</string>
+    <string name="station_already_visited">駅は既に訪問済み</string>
+    <string name="station_not_exist">駅が見つかりません</string>
+    <string name="document_not_exist">文書がありません、再試行か報告</string>
+    <string name="read_failed">読み込み失敗、再試行か報告</string>
+    <string name="clear_and_retry">クリアして再試行</string>
+    <string name="enter_new_name">新しい名前を入力</string>
+    <string name="get_user_data_failed">データ取得失敗、再試行か報告</string>
+    <string name="modified">修正済み</string>
+    <string name="creating_widget">ウィジェット作成中</string>
+    <string name="confirm_widget_request">ウィジェット申請確認</string>
+    <string name="request_failed">リクエスト失敗、非対応</string>
+    <string name="widget_not_supported">ウィジェット非対応</string>
+    <string name="change_successful">変更完了</string>
+    <string name="change_name_failed">名前変更失敗、再試行か報告</string>
+    <string name="reset_password_email_sent">リセットメール送信済み</string>
+    <string name="reset_password_email_failed">メール送信失敗、再試行か報告</string>
+    <string name="failure_retry_or_report">失敗、再試行か報告</string>
+    <string name="qr_code_generation_failed">QRコード生成失敗、再試行か報告</string>
+    <string name="widget_added_to_home">ウィジェットがホームに追加されました</string>
+    <string name="registration_successful">登録成功</string>
+    <string name="registration_failed_retry_or_report">登録失敗、再試行か報告</string>
+    <string name="camera_required">カメラを有効にしてください</string>
+    <string name="please_select_station_name">駅名を選択してください</string>
+    <string name="insufficient_coins">コイン不足</string>
+    <string name="coin_update_failed_retry_or_report">コイン更新失敗、再試行か報告</string>
+    <string name="coupon_save_failed_retry_or_report">クーポン保存失敗、再試行か報告</string>
+    <string name="error">エラー</string>
+
+    <string name="Version">バージョン：</string>
+    <string name="Coin">コイン</string>
+    <string name="Received">受け取り済み</string>
+    <string name="Failed_to_collect">受け取りに失敗しました。再試行するか報告してください</string>
+    <string name="Successfully_received">正常に受け取りました</string>
+    <string name="Not_qualified">資格がありません</string>
+    <string name="error_account_not_exist">アカウントが存在しません</string>
+    <string name="error_invalid_credentials">アカウントまたはパスワードが無効です</string>
+    <string name="error_account_exists">アカウントは既に存在します</string>
+    <string name="error_network">ネットワーク接続の問題があります。接続を確認してください</string>
+    <string name="error_unknown">不明なエラーが発生しました</string>
+
+</resources>

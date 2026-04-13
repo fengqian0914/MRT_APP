@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Login Page -->
+    <string name="app_versions">1.0</string>
+    <string name="app_name">Metro Journey Stamp Collection</string>
+    <string name="login">Log In</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forget_password">Forget The Password</string>
+    <string name="Guest_login">Guest Login</string>
+    <!-- Register -->
+    <string name="password_repeat">Confirm Password</string>
+    <string name="back">Return</string>
+    <string name="username">Username</string>
+    <string name="user_Photo_stickers">Avatar Selection</string>
+    <string name="Submit_registration">Submit Registration</string>
+    <string name="register">Go To Register Account</string>
+    <string name="register_r">Register An Account</string>
+    <string name="Task">Task</string>
+    <string name="Achievement">Achievement</string>
+    <string name="setting_text">Settings</string>
+    <string name="logout">Sign Out</string>
+    <string name="settiing_user">Personal Data</string>
+    <string name="settiing_notifications">Notify</string>
+    <string name="settiing_moonmode">Dark Mode</string>
+    <string name="Gender_Male">Male</string>
+    <string name="Gender_Female">Female</string>
+    <string name="Gender_Other">Other/Not Convenient To Disclose</string>
+    <string name="register_left_text">Haven\'t Registered An Account Yet?</string>
+    <string name="wecome_text">Welcome To Metro Journey Stamp Collection</string>
+    <string name="scan_result">Scan Results</string>
+    <string name="route_BL">Bannan Line</string>
+    <string name="route_BR">Wenhu Line</string>
+    <string name="route_G">Songshan-Xindian Line</string>
+    <string name="route_O">Zhonghe-Xinlu Line</string>
+    <string name="route_Y">Circular Line</string>
+    <string name="route_R">Tamsui-Xinyi Line</string>
+    <string name="route_R22A">Xinbeitou Branch Line</string>
+    <string name="route_G03A">Xiaobitan Branch Line</string>
+    <string name="route_BL_en">BL</string>
+    <string name="route_BR_en">BR</string>
+    <string name="route_G_en">G</string>
+    <string name="route_O_en">O</string>
+    <string name="route_Y_en">Y</string>
+    <string name="route_R_en">R</string>
+    <string name="scan">Scanning</string>
+    <string name="Camera_verify_btn">Go Collect Stamps</string>
+    <!-- Front Page -->
+    <string name="start_station">starting station</string>
+    <string name="end_station">terminal station</string>
+    <string name="total_times">Estimated Travel Time</string>
+    <string name="total_money">Fare</string>
+    <string name="station_data_btn">See More Station Information</string>
+    <string name="return_btn">Reset</string>
+    <string name="unanimous_vote">regular tickets</string>
+    <string name="Discount_tickets">concession tickets</string>
+    <string name="Taipei_City_Children_Ticket">Taipei Children\'s Ticket</string>
+    <string name="dollar">New Taiwan Dollar</string>
+    <string name="tickey_type">Ticket Type</string>
+
+    <!-- Route Planning -->
+    <string name="route_planning_btn">Route Planning</string>
+    <!-- Station Information Page -->
+    <string name="Station_information">Station Information</string>
+    <string name="Train_information">Train Information</string>
+    <string name="Station_informationText">Station Introduction</string>
+
+    <string name="ExitType1_0">Stairs</string>
+    <string name="ExitType1_1">No Stairs</string>
+    <string name="ExitType2_0">No Escalator</string>
+    <string name="ExitType2_1">Two-Way Escalator</string>
+    <string name="ExitType2_2">Escalator Up</string>
+    <string name="ExitType2_3">Down Escalator</string>
+    <string name="ExitType2_4">Schedule Adjustment</string>
+
+    <string name="ExitType3_0">Elevator</string>
+    <string name="ExitType3_1">No Elevator</string>
+    <!-- Train Information Page -->
+    <string name="Train_arrives">Train Arrives</string>
+    <string name="Train_arrives_time">Update In Seconds</string>
+    <string name="remindbtn">Arrival Reminder</string>
+    <string name="errorStation">Abnormality: Some Sections Of The Circular Line Were Damaged For Some Reason, So That The Information On This Section Cannot Be Displayed.</string>
+    <string name="errorStation2">Abnormality: The Mrt System Information Is Abnormal, And Trains Bound For Banqiao Section May Not Be Displayed Properly. And Some Information Is Read Abnormally</string>
+    <string name="ToStationText">To</string>
+    <string name="arriving_in_minutes">The train to %1$s will arrive in %2$s minutes</string>
+    <string name="train_approaching">The train is approaching!!!</string>
+    <string name="train_reciprocal_error">Countdown time error</string>
+    <string name="setting_success_reminder">Successfully set. You will be reminded before arrival.</string>
+
+    <!-- Mall Page -->
+    <string name="StoreName">Points Mall</string>
+    <string name="ProductquantityName">Remaining Quantity</string>
+    <string name="exchange">Exchange</string>
+    <!-- Mall Bounce -->
+    <string name="bottom_sheet_layout_title">Exchange</string>
+    <string name="exchange_final">Confirm Exchange</string>
+    <string name="Productquantity">Remaining Quantity</string>
+    <string name="Redemption_successful">Redemption Successful</string>
+    <string name="Exchange_Instructions">Purchase Instructions: This Screen Only Provides Simulation Operations, Not Actual Exchange. \n some Pictures Of This Mall Are From Taipei Mrt Shopee Mall</string>
+    <!-- Achievement -->
+    <string name="Task_text">Task</string>
+    <string name="Today_task">Today\'s Task</string>
+    <string name="Tasks_of_the_week">This Week\'s Tasks</string>
+    <string name="This_month_tasks">This Month\'s Tasks</string>
+    <string name="Deadline">Deadline:</string>
+    <string name="Year">Year</string>
+    <string name="moon">Moon</string>
+    <string name="days">Day</string>
+    <string name="hour">Hour</string>
+    <string name="minute">Minute</string>
+    <string name="Second">Seconds</string>
+    <string name="Bronze_Award">Bronze Reward</string>
+    <string name="Silver_Award">Silver Reward</string>
+    <string name="Gold_Award">Gold Reward</string>
+
+    <!-- Setting Page -->
+    <string name="Setting_default_name">Username</string>
+    <string name="Setting_tab_name">Name Modification</string>
+    <string name="Setting_tab_password">Password Change</string>
+    <string name="Setting_tab_Image">Photo Modification</string>
+    <string name="Setting_btnEmail">Send Verification Letter</string>
+    <!-- Voucher Page -->
+    <string name="ProductName">Product Name:</string>
+    <string name="expiryTime">Expiry Date:</string>
+    <string name="Not_used_information">Not Used</string>
+    <string name="Expired_information">Expired</string>
+    <string name="QR_quantity_Title">Quantity:</string>
+    <string name="QR_redeemCode_Title">Redeem Code:</string>
+    <string name="QR_Title">Scan To Redeem</string>
+    <string name="QR_Change_btn">Confirm Exchange</string>
+    <string name="Coupon_expired_text">Expired</string>
+    <string name="No_coupon_available">No Voucher Available</string>
+    <string name="No_expired_vouchers">No Expired Redemption Coupons</string>
+    <!-- Setting Menu -->
+    <string name="Setting_user">Personal Data</string>
+    <string name="Setting_Station">Gadget</string>
+    <string name="Setting_coupon">Redemption Record</string>
+    <string name="Setting_language">Language</string>
+    <string name="Setting_darkmode">Night Mode</string>
+    <string name="Setting_FAQ">Faq</string>
+    <string name="Setting_about">Contact Us</string>
+    <string name="Setting_other">Other</string>
+    <string name="Setting_logout">Sign Out</string>
+    <!-- Personal Information -->
+    <string name="Setting_user_title">Personal Information Modification</string>
+    <string name="Setting_user_username">Username</string>
+    <string name="Setting_user_submit">Confirm Changes</string>
+    <!-- Language Menu -->
+    <string name="setting_language_title">Language</string>
+    <string name="setting_language_btn">Change Language</string>
+    <string name="bar_home">Home</string>
+    <string name="bar_store">Mall</string>
+    <string name="password_repeact">Confirm Password</string>
+    <!-- Common Site Menu -->
+    <string name="setting_stations_spinner_route">Choose A Route:</string>
+    <string name="setting_stations_spinner_station">Select Site:</string>
+    <string name="setting_stations_confirm">Confirm Site:</string>
+    <string name="setting_stations_btn">Save</string>
+    <string name="setting_stations_info">Gadget Introduction</string>
+    <string name="setting_stations_Title">Gadgets-Site Settings</string>
+    <!-- Faq Menu -->
+    <string name="setting_FAQ_Title">Faq</string>
+    <!-- Widget -->
+    <string name="Last_updated">Last Updated:</string>
+    <string name="SetStation">Metro Station Site：</string>
+
+    <!-- Dialog -->
+    <string name="dialog_Previous">Previous</string>
+    <string name="dialog_Next">Next</string>
+    <!-- Train Arrival Information   -->
+    <string name="Train_Approaching">Train_Approaching</string>
+    <string name="End_Service">End of Service</string>
+    <string name="Loading_Data">Loading Data</string>
+    <!--    FAQ-->
+    <string name="faq_title_1">What functions does this app offer?</string>
+    <string name="faq_ans_1">Points Collection: Users can earn points by scanning station QR codes.\nReward Redemption: Accumulated points can be used to redeem selected items within the app. (Simulated)\nMRT Information: Provides real-time station information, fare inquiries, estimated travel time, and route guidance.\nWidget: Offers real-time arrival information for convenient trip planning.</string>
+
+    <string name="faq_title_2">Can I modify my information?</string>
+    <string name="faq_ans_2">Answer: Users can modify personal information, including name, password, and photo. Go to "Settings" and select "Edit Profile" to update.</string>
+
+    <string name="faq_title_3">How can I earn points?</string>
+    <string name="faq_ans_3">Method 1: Scan the QR code at the station to earn points.\nMethod 2: Collect achievements for specific stations, such as those containing "Mountain" in the name.\nNote: Each QR code can only be scanned once per day. Ensure a stable network connection and camera access permissions.</string>
+
+    <string name="faq_title_4">How do I check station, train information, or fares?</string>
+    <string name="faq_ans_4">Station Info: Choose your station on the app homepage, click the "i" icon, and access detailed station information, including entrances and facilities.\nTrain Info: On the homepage, select your station, click the "i" icon, and swipe left to see real-time train arrivals.\nFare Inquiry: Choose a start and end station, and the system will calculate the fare and estimated travel time to assist in planning your trip.</string>
+
+    <string name="faq_title_5">What should I do if I can’t scan the QR code?</string>
+    <string name="faq_ans_5">Verify station arrival: Ensure you have reached the specified station and the QR code has not yet been scanned.\nConfirm QR code: Ensure the QR code corresponds to the designated MRT station.\nAdditional solutions:\n1. Clean the camera lens.\n2. Check network stability.\n3. If scanning still fails, restart the app and try again.</string>
+
+    <string name="faq_title_6">How do I use the widget?</string>
+    <string name="faq_ans_6">Adding the widget: First, go to "Settings" and choose your preferred line and station, save it, and authorize access. Then, place the widget on the home screen.\nModifying stations: To change the station, reselect in "Settings" and save the new preferences.</string>
+
+    <string name="faq_title_7">How do I use the redemption feature?</string>
+    <string name="faq_ans_7">Access Redemption Center: Open the app, select the "Mall" section, and browse redeemable items.\nConfirm Redemption: Tap "Redeem Now" to receive a redemption code or QR code. In the redemption record, select an unused item, click "Redeem," and confirm.\nViewing redeemed items: Go to "Settings" and select "Redemption History" to view unused or expired items.\nNote: The redemption feature is simulated and cannot obtain the actual item.</string>
+
+    <string name="faq_title_8">What should I do if the Circular Line has issues?</string>
+    <string name="faq_ans_8">Some sections of the Circular Line were damaged in the April 3 earthquake, causing issues in the Banqiao-Zhonghe section. This may affect train arrival information. We apologize for the inconvenience.</string>
+
+    <string name="faq_title_9">How can I contact customer service or provide feedback?</string>
+    <string name="faq_ans_9">Contact method: In "Settings," tap "About Us" to find contact details and submit issues or suggestions via a survey. For technical issues, please attach a screenshot or error description to help us assist you faster.</string>
+
+    <string name="faq_title_10">How can I restart or reinstall the app if I encounter issues?</string>
+    <string name="faq_ans_10">Restart the app: If the app isn\'t functioning properly, try closing and reopening it.\n Clear cache: In phone "Settings" > "Apps" > select the app, go to "Storage," and tap "Clear Cache."\nReinstall: If the issue persists, uninstall and reinstall the app. After reinstalling, log in again.\nReport issue: If issues persist, please contact customer support with a description to help resolve the issue.</string>
+
+    <string name="faq_title_11">What are the data sources for the API?</string>
+    <string name="faq_ans_11">We obtain data from two main sources: \n Taipei MRT API: The Taipei MRT API provides required travel time, arrival information, etc., enabling access to essential station data.\nTDX Data Interface: The Ministry of Transport\'s TDX platform provides extensive public transportation data, including station facilities and fare details, through its API, helping us retrieve necessary station information.</string>
+    <string name="data_integration_taipei_metro">Data Integration with "Taipei Metro"</string>
+    <string name="data_integration_tdx_platform">Data Integration with "Taiwan MOTC TDX Platform"</string>
+    <!--Contact Us-->
+    <string name="about_form_title">Feedback and Issue Reporting</string>
+    <string name="about_form_text">Your feedback is our driving force for improvement! If you have suggestions, feedback, or encounter any issues, please let us know. After filling out the feedback form, we will carefully read each submission and strive to make improvements to provide a better app experience.</string>
+    <string name="about_form_btn">Report Now</string>
+
+    <!--Other-->
+    <string name="after_login">Available after login</string>
+    <string name="backdialog_title">Confirm Exit</string>
+    <string name="backdialog_msg">Are you sure you want to exit?</string>
+    <string name="backdialog_y">Yes</string>
+    <string name="backdialog_n">No</string>
+    <string name="Guest_Title">Guest Account</string>
+    <string name="ribbonName">Not Unlocked</string>
+    <string name="input_all_fields">Enter all fields</string>
+    <string name="registration_success">Registration successful</string>
+    <string name="save_user_data_failed">Save failed, retry or report</string>
+    <string name="email_already_registered">Email registered</string>
+    <string name="registration_failed">Registration failed, retry or report</string>
+    <string name="image_upload_failed">Image upload failed, retry or report</string>
+    <string name="image_saved_successfully">Image saved</string>
+    <string name="image_save_failed">Save image failed, retry or report</string>
+    <string name="operation_too_fast">Too fast, try later</string>
+    <string name="station_already_visited">Station visited</string>
+    <string name="station_not_exist">Station not found</string>
+    <string name="document_not_exist">Document not found, retry or report</string>
+    <string name="read_failed">Read failed, retry or report</string>
+    <string name="clear_and_retry">Clear and retry</string>
+    <string name="enter_new_name">Enter new name</string>
+    <string name="get_user_data_failed">Failed to get data, retry or report</string>
+    <string name="modified">Modified</string>
+    <string name="creating_widget">Creating widget</string>
+    <string name="confirm_widget_request">Confirm widget request</string>
+    <string name="request_failed">Request failed, unsupported</string>
+    <string name="widget_not_supported">Widget not supported</string>
+    <string name="change_successful">Change successful</string>
+    <string name="change_name_failed">Name change failed, retry or report</string>
+    <string name="reset_password_email_sent">Reset email sent</string>
+    <string name="reset_password_email_failed">Email failed, retry or report</string>
+    <string name="failure_retry_or_report">Failure, retry or report</string>
+    <string name="qr_code_generation_failed">QR code generation failed, retry or report</string>
+    <string name="widget_added_to_home">Widget added to home screen</string>
+    <string name="registration_successful">Registration successful</string>
+    <string name="registration_failed_retry_or_report">Registration failed, retry or report</string>
+    <string name="camera_required">Camera must be enabled</string>
+    <string name="please_select_station_name">Please select station name</string>
+    <string name="insufficient_coins">Insufficient coins</string>
+    <string name="coin_update_failed_retry_or_report">Coin update failed, retry or report</string>
+    <string name="coupon_save_failed_retry_or_report">Saving coupon failed, retry or report</string>
+    <string name="error">Error</string>
+    <string name="Version">Version：</string>
+    <string name="Coin">Coin</string>
+    <string name="Received">Received</string>
+    <string name="Failed_to_collect">Failed to collect, please retry or report</string>
+    <string name="Successfully_received">Successfully received</string>
+    <string name="Not_qualified">Not qualified</string>
+    <string name="error_account_not_exist">Account does not exist</string>
+    <string name="error_invalid_credentials">Invalid account or password</string>
+    <string name="error_account_exists">Account already exists</string>
+    <string name="error_network">Network connection issue, please check your connection</string>
+    <string name="error_unknown">An unknown error occurred</string>
+
+</resources>
